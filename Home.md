@@ -4,7 +4,7 @@ Welcome to the oolon wiki!
 
 ## What's there
 
-Refer to [Bud Cheat Sheet](https://github.com/bloom-lang/bud/blob/master/docs/cheat.md) and []() for concept definitions.
+Refer to [Bud Cheat Sheet](https://github.com/bloom-lang/bud/blob/master/docs/cheat.md) and [An Operational View Of Bloom](https://github.com/bloom-lang/bud/blob/master/docs/operational.md) for concept definitions.
 
 ### Table
 
