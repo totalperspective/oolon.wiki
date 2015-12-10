@@ -43,6 +43,7 @@ Refer to [Bud Cheat Sheet](https://github.com/bloom-lang/bud/blob/master/docs/ch
 
 #### TODO
 
+ * Specifying Invarients
  * Namespaces
  * Validation
  * Annotation
