@@ -12,29 +12,28 @@ Refer to [Bud Cheat Sheet](https://github.com/bloom-lang/bud/blob/master/docs/ch
  * Persistent Tables
  * Scratch Tables
  * Channels
+ * Interfaces
+ * Loopback
+ * Halt
 
 #### TODO
 
- * Interfaces
- * Periodic
- * Loopback
- * Halt
  * Data Stores (sync/async)
  * Temp
  * Lattices
 
-### Rules Types
+### Rule Types
 
  * Instantaneous
  * Deferred Insert
  * Asynchronous
+ * Reductions
+ * Updates/Upserts
 
 #### TODO
 
- * Reductions
  * Aggregations
  * Retractions
- * Updates/Upserts
 
 ### Composition
 
@@ -55,10 +54,10 @@ Refer to [Bud Cheat Sheet](https://github.com/bloom-lang/bud/blob/master/docs/ch
  * Quiescence
  * Deferred Assertions
  * Output Facts (i.e. channels)
-
-#### TODO
-
  * Wall clock time
  * Lineage Tracking
  * Retractions
  * Stratification
+
+#### TODO
+
